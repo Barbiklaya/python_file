@@ -32,4 +32,4 @@
 # for i in range(3, n, 3):
     # summ += i
 
-# print('Сумма:', summ)
+# print("Сумма:", summ)
