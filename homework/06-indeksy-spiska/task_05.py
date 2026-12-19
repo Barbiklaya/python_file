@@ -38,4 +38,4 @@
     # if i % 2 == 0:
         # summ += spisok[i]
 
-# print('Сумма:', summ)
+# print("Сумма:", summ)
