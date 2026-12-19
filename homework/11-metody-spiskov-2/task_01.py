@@ -26,3 +26,8 @@
 #   []
 
 # Решение
+# spisok = ["да", "нет", "может быть"]
+# removed = spisok.pop()
+
+# print("Убран:", removed)
+# print(spisok)
