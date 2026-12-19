@@ -33,3 +33,8 @@
 #   Закончилось позиций: 0
 
 # Решение
+# numbers = [12, 0, 7, 0, 0]
+
+# result = [value for value in numbers if not value]
+
+# print('Закончилось позиций:', len(result))
