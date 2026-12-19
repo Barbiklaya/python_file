@@ -39,3 +39,10 @@
 #   Всего: 1
 
 # Решение
+# spisok1 = [11, 12]
+# spisok2 = [21, 22, 23]
+
+# spisok1.extend(spisok2)
+
+# print(spisok1)
+# print("Всего:", len(spisok1))
