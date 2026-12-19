@@ -30,3 +30,12 @@
 #   Сумма: 3
 
 # Решение
+# spisok = [100, 50, 120, 40, 140, 30]
+
+# summ = 0
+
+# for i in range(6):
+    # if i % 2 == 0:
+        # summ += spisok[i]
+
+# print('Сумма:', summ)
