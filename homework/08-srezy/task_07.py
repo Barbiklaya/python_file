@@ -38,3 +38,11 @@
 #   Итоговая оценка: 1.00
 
 # Решение
+# spisok = [7, 8, 9, 6, 10]
+
+# ocenki = spisok[1:-1]
+
+# summ = sum(ocenki)
+# result = summ / 3
+
+# print("Итоговая оценка:", round(result, 2))
