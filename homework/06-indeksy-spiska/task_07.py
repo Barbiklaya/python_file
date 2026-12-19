@@ -49,4 +49,4 @@
     # if spisok[i] == spisok[i + 1]:
         # count += 1
 
-# print('Повторов подряд:', count)
+# print("Повторов подряд:", count)
