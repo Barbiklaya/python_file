@@ -43,3 +43,11 @@
 #   ['а', 'в']
 
 # Решение
+# spisok = ['а', 'б', 'в', 'г', 'д']
+
+# record1 = 2
+# record2 = 3
+
+# del spisok[record1 - 1:record2]
+
+# print(spisok)
