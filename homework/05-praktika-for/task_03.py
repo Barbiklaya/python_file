@@ -34,3 +34,12 @@
 #   Пятёрок: 0
 
 # Решение
+# grades = [5, 5, 4, 5, 3, 5]
+
+# count = 0
+
+# for i in range(6):
+    # if grades[i] == 5:
+        # count += 1
+
+# print('Пятёрок:', count)
