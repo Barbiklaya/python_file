@@ -32,3 +32,8 @@
 #   [10, 20, 30]
 
 # Решение
+# start = 0
+# granica = 100
+# step = 25
+
+# print(list(range(start, granica, step)))
