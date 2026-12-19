@@ -39,4 +39,4 @@
 # for i in range(7):
     # summ += steps[i]
 
-# print('Всего шагов:', summ)
+# print("Всего шагов:", summ)
