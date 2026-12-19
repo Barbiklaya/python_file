@@ -24,3 +24,12 @@
 #   Цвет: WHT
 
 # Решение
+# artikul = "KB-0450-BLK"
+
+# vid = artikul[0:2]
+# number = artikul[3:7]
+# color = artikul[8:11]
+
+# print("Вид:", vid)
+# print("Номер:", number)
+# print("Цвет:", color)
