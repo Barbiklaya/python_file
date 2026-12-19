@@ -30,3 +30,7 @@
 #   Итого: 0
 
 # Решение
+# numbers = [120, 80, 450]
+# result = sum(numbers)
+
+# print('Итого:', result)
