@@ -26,3 +26,11 @@
 #   []
 
 # Решение
+# count = 3
+
+# spisok = ["А-17", "А-18", "Б-04"]
+
+# removed = spisok.pop(0)
+
+# print("Вызван:", removed)
+# print(spisok)
