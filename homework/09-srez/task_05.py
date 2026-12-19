@@ -20,3 +20,11 @@
 #   Поезд 0750, вагон 12, класс K, место C
 
 # Решение
+ticket = "0123A07B"
+
+train = ticket[0:4]
+wagon = ticket[5:7]
+class_ = ticket[4:5]
+seat = ticket[7:8]
+
+print("Поезд", train + "","", "вагон", wagon + "","", "класс", class_ + "","", "место", seat)
