@@ -32,3 +32,11 @@
 #   Заказов нет
 
 # Решение
+# numbers = ['да', 'да', 'да']
+
+# if len(numbers) == 0:
+   # print('Заказов нет')
+# elif all(value == 'да' for value in numbers):
+   # print('Все оплачены')
+# else:
+  #  print('Есть неоплаченные')
