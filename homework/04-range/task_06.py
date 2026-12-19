@@ -29,3 +29,9 @@
 #   Отметок: 0
 
 # Решение
+# distance = 2000
+
+# spisok = list(range(500, distance + 1, 500))
+
+# print(spisok)
+# print('Отметок:', len(spisok))
