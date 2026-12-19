@@ -34,3 +34,6 @@
 #   Пятёрок: 0
 
 # Решение
+# numbers = [5, 5, 4, 5, 3, 5]
+
+# result = [value == 5 for value in numbers]
