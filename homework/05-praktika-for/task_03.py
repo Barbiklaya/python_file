@@ -42,4 +42,4 @@
     # if grades[i] == 5:
         # count += 1
 
-# print('Пятёрок:', count)
+# print("Пятёрок:", count)
