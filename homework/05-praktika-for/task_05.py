@@ -33,3 +33,12 @@
 #   Сумма чётных: 0
 
 # Решение
+# spisok = [5, 120, 75, 200, 33, 20]
+
+# summ = 0
+
+# for i in range(6):
+    # if spisok[i] % 2 == 0:
+        # summ += spisok[i]
+
+# print('Сумма чётных:', summ)
