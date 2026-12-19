@@ -26,3 +26,9 @@
 #   Призёры: XYZ
 
 # Решение
+# result = "KMRTA"
+
+# part = slice(3)
+# prizer = result[part]
+
+# print("Призёры:", prizer)
