@@ -35,4 +35,4 @@
 # spisok = [120, 135, 150, 171]
 
 # for i in range(4):
-    # print(i, ':', spisok[i])
+    # print(i, ":", spisok[i])
