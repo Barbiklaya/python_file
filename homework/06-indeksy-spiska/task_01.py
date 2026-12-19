@@ -26,3 +26,9 @@
 #   [5, 5, 5, 5]
 
 # Решение
+# spisok = [60, 75, 82, 90]
+
+# for i in range(4):
+    # spisok[i] += 5
+
+# print(spisok)
