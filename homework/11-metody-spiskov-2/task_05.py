@@ -24,3 +24,10 @@
 #   []
 
 # Решение
+# numbers = ["чай", "сахар"]
+
+# print(numbers)
+
+# numbers.clear()
+
+# print(numbers)
