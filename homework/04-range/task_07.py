@@ -32,3 +32,13 @@
 #   Всего: 8 км
 
 # Решение
+# a = 5
+# d = 2
+# n = 4
+
+# summ = 0
+
+# for i in range(a, a + n * d, d):
+    # summ += i
+
+# print('Всего:', summ, 'км')
