@@ -20,3 +20,10 @@
 #   [1, 1041, 1042, 1043]
 
 # Решение
+# spisok = [1041, 1042, 1043]
+
+# number = 1050
+
+# spisok = [number] + spisok
+
+# print(spisok)
