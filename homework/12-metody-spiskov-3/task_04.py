@@ -24,3 +24,8 @@
 #   []
 
 # Решение
+# numbers = ["хлеб", "сыр", "чай"]
+
+# del numbers[-1]
+
+# print(numbers)
