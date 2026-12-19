@@ -32,3 +32,8 @@
 #   []
 
 # Решение
+# numbers = [5, 120, 80, 95, 200, 80]
+
+# numbers.sort()
+
+# print(numbers)
