@@ -32,3 +32,7 @@
 #   
 
 # Решение
+# records = ['вход', 'оплата', 'выход']
+
+# for value in reversed(records):
+    # print(value)
