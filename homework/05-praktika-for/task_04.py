@@ -26,8 +26,8 @@
 #   
 
 # Решение
-# word = 'кот'
-# result = ''
+# word = "кот"
+# result = ""
 
 # for i in word:
     # result += i * 2
