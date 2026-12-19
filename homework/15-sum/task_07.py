@@ -35,3 +35,10 @@
 #   Дней теплее среднего: 0
 
 # Решение
+# numbers = [18, 20, 22, 24, 26]
+
+# srednee = sum(numbers) / len(numbers)
+
+# result = [value > srednee for value in numbers]
+
+# print('Дней теплее среднего:', sum(result))
