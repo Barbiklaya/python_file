@@ -33,3 +33,9 @@
 #   Баланс: 250
 
 # Решение
+# oststoc = 1000
+# numbers = [500, -200, -150]
+
+# result = sum(numbers, ostatoc)
+
+# print('Баланс:', result)
