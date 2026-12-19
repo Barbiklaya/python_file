@@ -26,3 +26,10 @@
 #   29.02.2024
 
 # Решение
+# date = "20251109'
+
+year = date[0:4]
+month = date[4:6]
+day = date[6:8]
+
+print(day + "." + month + "." + year)
