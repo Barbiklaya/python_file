@@ -26,3 +26,10 @@
 #   
 
 # Решение
+# word = 'кот'
+# result = ''
+
+# for i in word:
+    # result += i * 2
+
+# print(result)
