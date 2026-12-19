@@ -29,3 +29,10 @@
 #   [101, 102, 103, 999]
 
 # Решение
+# spisok = [101, 102, 103]
+
+# spisok_new = [201, 202]
+
+# spisok.extend(spisok_new)
+
+# print(spisok)
