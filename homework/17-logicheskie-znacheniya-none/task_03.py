@@ -32,3 +32,8 @@
 #   0
 
 # Решение
+# a = 0
+# b = 5
+
+# print(a and b)
+# print(a or b)
