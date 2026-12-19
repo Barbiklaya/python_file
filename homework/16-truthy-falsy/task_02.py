@@ -26,3 +26,9 @@
 #   В наличии: 1
 
 # Решение
+# ostatoc = 14
+
+# if ostatoc:
+    # print('В наличии:', ostatoc)
+# else:
+    # print('Товар закончился')
