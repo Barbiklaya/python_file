@@ -41,4 +41,4 @@
 # for i in range(a, a + n * d, d):
     # summ += i
 
-# print('Всего:', summ, 'км')
+# print("Всего:", summ, "км")
