@@ -36,3 +36,7 @@
 #   7
 
 # Решение
+# spisok = [100, 250, 80, 300, 45]
+
+# for i in range(len(spisok) - 1, -1, -1):
+    # print(spisok[i])
