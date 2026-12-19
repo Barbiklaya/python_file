@@ -25,3 +25,8 @@
 #   [70]
 
 # Решение
+# numbers = [62, 60, 61, 65]
+
+# numbers.reverse()
+
+# print(numbers)
