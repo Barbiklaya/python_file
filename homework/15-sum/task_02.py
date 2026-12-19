@@ -31,3 +31,10 @@
 #   Чеков нет
 
 # Решение
+# numbers = [120, 250, 310]
+
+# if len(numbers) == 0:
+    # print('Чеков нет')
+# else:
+    # result = sum(numbers) / len(numbers)
+    # print('Средний чек:', round(result, 2))
