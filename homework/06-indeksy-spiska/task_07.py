@@ -41,3 +41,12 @@
 #   Повторов подряд: 5
 
 # Решение
+# spisok = [4, 4, 7, 7, 7, 2]
+
+# count = 0
+
+# for i in range(5):
+    # if spisok[i] == spisok[i + 1]:
+        # count += 1
+
+# print('Повторов подряд:', count)
