@@ -26,3 +26,10 @@
 #   Сумма: 165
 
 # Решение
+# n = 10
+# summ = 0
+
+# for i in range(3, n, 3):
+    # summ += i
+
+# print('Сумма:', summ)
