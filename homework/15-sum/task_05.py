@@ -30,3 +30,8 @@
 #   Общий вес: 0.00 кг
 
 # Решение
+# numbers = [12.5, 7.3, 9.2]
+
+# result = round(sum(numbers), 2)
+
+# print(f'Общий вес: {result:.2f} кг')
