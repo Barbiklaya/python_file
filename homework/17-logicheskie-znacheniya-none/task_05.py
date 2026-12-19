@@ -35,3 +35,11 @@
 #   Контакт: нет контактов
 
 # Решение
+# nickname = 'fox'
+# city = 'Казань'
+# phone = '+7900'
+# email = 'fox@mail.ru'
+
+# print('Ник:', nickname or 'аноним')
+# print('Город:', city or 'не указан')
+# print('Контакт:', phone or email or 'нет контактов')
