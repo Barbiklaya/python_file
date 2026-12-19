@@ -41,4 +41,4 @@
     # if spisok[i] % 2 == 0:
         # summ += spisok[i]
 
-# print('Сумма чётных:', summ)
+# print("Сумма чётных:", summ)
