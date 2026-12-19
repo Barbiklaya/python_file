@@ -31,7 +31,7 @@
 #   0
 
 # Решение
-n = 7
+#cn = 7
 
-for i in range(n, -1, -3):
-    print(i)
+# for i in range(n, -1, -3):
+    # print(i)
